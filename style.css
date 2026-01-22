@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+    font-weight: 700;
+    color: #1b1b1b;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+    background: #1f1f1f;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.calculator{
+    background-color: #F8EEB4;
+    padding: 20px;
+    border-radius: 25px;
+}
+
+.calculator .topbar{
+    background-color: #F8EEB4;
+    border: 3px solid #616F39;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: -22px;
+    margin-left: -20px;
+    margin-right: -20px;
+    border-radius: 25px 25px 0px 0px;
+}
+.topbar .title{
+    font-weight: 700;
+    color: #1b1b1b;
+    font-size: 16px;
+}
+.calculator .topbar .close{
+    position: absolute;
+    right: -3px;
+    width: 60px;
+    height: 56px;
+    border: 3px solid #616F39;
+    background: #A7D129;   
+    place-items: center;   
+    font-weight: 700;
+    cursor: pointer;   
+    border-radius: 0px 25px 0px 0px;  
+}
+
+form .btn{
+    padding: 15px;
+    border: 3px solid #616F39;
+    background-color: #A7D129;
+    margin-top: -22px;
+    margin-left: -20px;
+    margin-right: -20px;
+    margin-bottom: -20px;
+    border-radius: 20px 20px 25px 25px;
+}
+
+.calculator form input{
+    border: 3px solid #616F39;
+    outline: 0;
+    width: 60px;
+    height: 60px;
+    border-radius: 20px;
+    box-shadow: 3px 3px 0px rgba(0,0,0,.35);;
+    background: #F8EEB4;
+    font-size: 20px;
+    color: #000;
+    cursor: pointer;
+    margin: 5px;
+    transition: transform .08s ease, box-shadow .08s ease, filter .08s ease;
+}
+
+form .display{
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+}
+
+form .display input{
+    text-align: right;
+    flex: 1;
+    font-size: 45px;
+    box-shadow: none;
+    background: transparent;
+    border: none;
+    margin-bottom: 25px;
+}
+
+form input.equal{
+    width: 135px;
+}
+
+/* efek ditekan */
+.calculator form input:hover{
+  transform: translateY(-2px);
+}
+
+.calculator form input:active{
+  transform: translateY(3px);
+  box-shadow: 1px 1px 0px rgba(0,0,0,.35);
+}
+
+/* tombol close */
+.calculator .topbar .close:active{
+  transform: translateY(-2px);
+}
